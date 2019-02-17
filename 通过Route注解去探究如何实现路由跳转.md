@@ -31,7 +31,7 @@ public class Main2Activity extends AppCompatActivity {}
 public class ShowActivity extends AppCompatActivity {}
 
 ```
-在项目编译的时候，我们将会通过apt生成EaseRouter_Root_app文件和EaseRouter_Group_main、EEaseRouter_Group_show等文件，EaseRouter_Root_app文件对应于app module，里面记录着本module下所有的分组信息，EaseRouter_Group_main、EaseRouter_Group_show文件分别记载着当前分组的所有路由地址和ActivityClass映射信息。<br/>
+在项目编译的时候，我们将会通过apt生成EaseRouter_Root_app文件和EaseRouter_Group_main、EEaseRouter_Group_show等文件，EaseRouter_Root_app文件对应于app module，里面记录着本module下所有的分组信息，EaseRouter_Group_main、EaseRouter_Group_show文件分别记载着app module下每个分组的所有路由地址和ActivityClass映射信息。<br/>
 本demo在编译的时候会生成类如下所示，先不要管这些类是怎么生成的，仔细看类的内容
 ```
 public class EaseRouter_Root_app implements IRouteRoot {
